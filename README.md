@@ -1,5 +1,7 @@
 # poor-tools
 
+[![circus](https://build.brkn.lol/badge/poor-tools.svg)](https://build.brkn.lol/badge/poor-tools)
+
 A collection of quick-and-dirty shell hacks pretending to be real tools.
 Made for situations where you can't install the proper thing (no internet, no package manager, no compiler, no patience).
 
