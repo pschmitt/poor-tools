@@ -1,4 +1,4 @@
-FROM python:3.15.3-slim
+FROM python:3.16.0a2-slim
 
 # Build argument for version information
 ARG GIT_COMMIT_SHA=unknown
